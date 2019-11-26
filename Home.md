@@ -1,1 +1,2 @@
 Welcome to the ProyectoEstructurasDeDatos wiki!
+Se eligio un árbol binario de busqueda porque se requiere contar la frecuencia de caracteres en una cadena y dicha frecuencia se almacena en el árbol binario, en donde en las hojas se almacenan los cactere, llegando la hoja se almacena el dato binario en una pila para despues ser mostrado en pantalla.
