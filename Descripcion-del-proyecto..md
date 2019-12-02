@@ -14,13 +14,18 @@ A=53
 B=23
 C=134
 E=65
-Tambien cabe mencionar que los 0's y 1's se otorgan dependiendo de a donde vayan ser insertados en el arbol binario en nuestro caso es Izquierda(0) y Derecha(1) siendo la izquierda numeros menores a la raiz y mayores a la raiz a la derecha.
+También cabe mencionar que los 0's y 1's se otorgan dependiendo de a donde vayan ser insertados en el árbol binario en nuestro caso es Izquierda(0) y Derecha(1) siendo la izquierda números menores a la raíz y mayores a la raíz a la derecha.
 
 Para asignar los codigos binarios para cada caracter se recorre el arbol binario teniendo en cuenta lo anterior.
-Es decir si para encontrar el caracter A con peso 53 tiene que recorrer el arbol izquierda,derecha,derecha,izquierda su codigo binario de ese caracter seria el 0110.
-
-Cada caracter con su codigo binario es guardado dentro de una pila donde despues se escribe en un archivo de texto llamado codificado.txt
+Es decir si para encontrar el caracter A con una frecuencia 53 tiene que recorrer el arbol izquierda,derecha,derecha,izquierda su codigo binario de ese caracter seria el 0110.
+posteriormente se le asigna un peso a cada frecuencia y para que después sea comprimido de una manera mas eficiente.
+Cada caracter con su codigo binario es guardado dentro de una pila donde después se escribe en un archivo de texto llamado codificado.txt
 
 Decodificacion del codigo huffman.
-
-Para la decodificacion Huffman toma el archivo de texto codificado.txt y 
+Para la decodificacion de Huffman toma el archivo de texto codificado.txt y 
+Pues resulta que decodificar es mucho más fácil que codificar. Sólo fue necesario seguir estos pasos:
+Cargar el diccionario a la memoria
+Empezar a leer bits del archivo binario (saltarse el primer 1).
+Leer bits de uno en uno, y checar si la cadena de bits está en el diccionario
+Si encontramos la cadena de bits en el diccionario, escribir al archivo de salida
+Si es el final, terminar. Si no,repetimos el paso anterior.
